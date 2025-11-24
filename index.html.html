@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Английский для малышей - Онлайн занятия</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Comic Sans MS', 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: white;
+            border-radius: 30px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            margin-bottom: 40px;
+            animation: slideDown 0.8s ease;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            font-size: 3em;
+            background: linear-gradient(45deg, #FF6B6B, #4ECDC4, #45B7D1, #FFA07A);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradient 3s ease infinite;
+            margin-bottom: 15px;
+        }
+
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .subtitle {
+            font-size: 1.5em;
+            color: #666;
+            margin-top: 10px;
+        }
+
+        .section {
+            background: white;
+            border-radius: 30px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+            animation: fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 {
+            font-size: 2.5em;
+            color: #667eea;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 30px;
+            border-radius: 20px;
+            color: white;
+            text-align: center;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px) scale(1.05);
+        }
+
+        .emoji {
+            font-size: 3em;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .feature-card h3 {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+
+        .price-box {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            padding: 40px;
+            border-radius: 25px;
+            color: white;
+            text-align: center;
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .price {
+            font-size: 3em;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .benefit {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .benefit h3 {
+            color: #d35400;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #FF6B6B, #FFA07A);
+            color: white;
+            padding: 20px 50px;
+            font-size: 1.5em;
+            border-radius: 50px;
+            text-decoration: none;
+            margin-top: 30px;
+            box-shadow: 0 10px 30px rgba(255, 107, 107, 0.4);
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 15px 40px rgba(255, 107, 107, 0.6);
+        }
+
+        .stars {
+            color: #FFD700;
+            font-size: 2em;
+            margin: 20px 0;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            padding: 30px;
+            margin-top: 40px;
+        }
+
+        .age-group {
+            display: inline-block;
+            background: linear-gradient(135deg, #4ECDC4, #45B7D1);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 30px;
+            margin: 10px;
+            font-size: 1.2em;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .bounce {
+            animation: bounce 2s ease infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="bounce">🌟 Английский для малышей 🌟</h1>
+            <p class="subtitle">Играем и учимся онлайн!</p>
+            <div class="stars">★★★★★</div>
+            <div>
+                <span class="age-group">👶 От 5 лет</span>
+                <span class="age-group">🎒 1-4 классы</span>
+            </div>
+        </header>
+
+        <div class="section">
+            <h2>🎮 Занятия в игровой форме</h2>
+            <p style="text-align: center; font-size: 1.2em; color: #666; margin-bottom: 20px;">
+                Ваш ребенок полюбит английский! Мы превращаем обучение в увлекательное приключение!
+            </p>
+            <div class="features">
+                <div class="feature-card">
+                    <span class="emoji">🎨</span>
+                    <h3>Рисуем и учим слова</h3>
+                    <p>Творческие задания на английском</p>
+                </div>
+                <div class="feature-card">
+                    <span class="emoji">🎵</span>
+                    <h3>Поём песенки</h3>
+                    <p>Запоминаем через музыку</p>
+                </div>
+                <div class="feature-card">
+                    <span class="emoji">🎭</span>
+                    <h3>Играем в ролевые игры</h3>
+                    <p>Практикуем разговорный английский</p>
+                </div>
+                <div class="feature-card">
+                    <span class="emoji">📚</span>
+                    <h3>Читаем сказки</h3>
+                    <p>Погружаемся в языковую среду</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>💻 Удобство онлайн-занятий</h2>
+            <div class="benefits">
+                <div class="benefit">
+                    <h3>🏠 Учимся дома</h3>
+                    <p>Не нужно тратить время на дорогу! Ребёнок занимается в комфортной домашней обстановке.</p>
+                </div>
+                <div class="benefit">
+                    <h3>⏰ Гибкий график</h3>
+                    <p>Выбирайте удобное время для занятий. Подстраиваемся под ваш режим дня!</p>
+                </div>
+                <div class="benefit">
+                    <h3>🎥 Современные технологии</h3>
+                    <p>Интерактивные игры, яркие презентации и видео делают урок незабываемым!</p>
+                </div>
+                <div class="benefit">
+                    <h3>👨‍👩‍👧 Родители рядом</h3>
+                    <p>Вы можете наблюдать за успехами ребёнка в режиме реального времени!</p>
+                </div>
+                <div class="benefit">
+                    <h3>🌍 Безопасность</h3>
+                    <p>Ребёнок всегда под присмотром, никаких поездок по городу!</p>
+                </div>
+                <div class="benefit">
+                    <h3>💰 Экономия</h3>
+                    <p>Не нужно тратиться на транспорт и сборы на дорогу!</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>💳 Цены и условия</h2>
+            <div class="price-box">
+                <h3 style="font-size: 2em;">Индивидуальное занятие</h3>
+                <div class="price">от 700 ₽</div>
+                <p style="font-size: 1.3em;">⏱️ Продолжительность: 40 минут</p>
+                <p style="margin-top: 15px; font-size: 1.1em;">Полноценный урок с максимальной пользой для вашего малыша!</p>
+            </div>
+            <div style="text-align: center; margin-top: 30px;">
+                <p style="font-size: 1.2em; color: #666;">
+                    🎁 <strong>Первое пробное занятие БЕСПЛАТНО!</strong><br>
+                    Познакомимся, покажем как проходят уроки и составим индивидуальную программу!
+                </p>
+            </div>
+        </div>
+
+        <div class="section" style="text-align: center;">
+            <h2>📞 Запишитесь на бесплатный урок!</h2>
+            <p style="font-size: 1.3em; color: #666; margin: 20px 0;">
+                Дайте вашему ребёнку возможность полюбить английский язык!<br>
+                Занятия проходят в весёлой игровой форме 🎉
+            </p>
+            <button class="cta-button" onclick="alert('Свяжитесь с нами:\n📱 Телефон: +7 (XXX) XXX-XX-XX\n📧 Email: english@example.com\n💬 Telegram: @english_tutor')">
+                Записаться сейчас! 🚀
+            </button>
+            <div style="margin-top: 30px; font-size: 1.1em; color: #666;">
+                <p>📱 Телефон: +7 (912) 842-61-14</p>
+                <p>📧 Email: veranda82@list.ru</p>
+        </div>
+        </div>
+
+        <footer>
+            <p style="font-size: 1.2em;">🌈 Английский язык - это легко и весело! 🌈</p>
+            <p style="margin-top: 10px;">© 2025 Онлайн школа английского для малышей</p>
+        </footer>
+    </div>
+</body>
+</html>
